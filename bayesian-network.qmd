@@ -1,0 +1,50 @@
+---
+author: Khiem Nguyen
+format:
+    html:
+        embed-resources: true
+---
+
+# TopOpt
+
+## Title
+
+Topology optimization for mechanical structures
+
+## Description
+
+Disclaimer: The student should have learned Introduction to Machine Learning and Artificial Intelligence 4, or must have been able to implement a multilayer perceptrons using PyTorch, before choosing this project. Without any experience with Deep Neural Networks, please do not choose this project, as it will be a precarious choice.
+
+Deep Neural Networks are powerful, but they are often "overconfident." A standard network will classify an image of a cat as a "dog" with 99% confidence if it has never seen a cat before. In safety-critical systems—like autonomous driving or medical diagnosis—not knowing what you don't know can be dangerous. This thesis explores Bayesian Neural Networks (BNNs). Unlike standard networks, which use fixed weights, BNNs treat weights as probability distributions: w∼P(w∣D)
+
+Your goal will be to implement and evaluate BNN architectures to quantify predictive uncertainty. You will investigate how these networks perform on Out-of-Distribution (OOD) data compared to deterministic baselines.
+
+What you will do:
+    - Review: Dive into literature on Variational Inference, MC-Dropout, and Ensemble methods.
+    - Implement: Build BNN models using Python and PyTorch.
+    - Experiment: Compare BNNs against standard DNNs on metrics like calibration error and OOD detection.
+    - Analyze: Visualize the "uncertainty surface" of the model.
+
+To have a first state of the project, the students are referred to the following references -- The students should be able to download these references using eduroam:
+
+(1)    https://arxiv.org/abs/1510.04232
+(2)    https://doi.org/10.1016/j.compstruc.2017.07.031
+(3)    https://doi.org/10.1016/j.cma.2020.112898
+
+## Prerequisite Skills
+
+The student should feel comfortable with programming languages such as MATLAB and/or Python. Python is preferable though. Some knowledge of Continuum Mechanics would be fantastic. It is essential that the students are comfortable with writing code in Python and are able to use NumPy and SciPy packages in Python.
+
+## Courses 
+ENG4110P BEng Individual Project (Hons)
+
+## Programmes
+
+- Civil Engineering,BEng
+- Civil Eng with Archtct,BEng
+- Mechanical Engineering,BEng
+- Mech Eng with Aero,BEng 
+- Civil Engineering,MEng
+- Civil Eng with Archtct,MEng
+- Mechanical Engineering,MEng
+- Mech Eng with Aero,MEng 

@@ -1,0 +1,46 @@
+---
+author: Khiem Nguyen
+format:
+    html:
+        embed-resources: true
+---
+
+# Topology Optimization
+
+## Title
+
+Topology optimization for mechanical structures
+
+## Description
+
+# Description
+
+Topology optimization is a computational design approach used in engineering to optimize the material distribution within a given design space, with the goal of achieving the best performance under specified constraints. The primary objective of topology optimization is to find the most efficient and lightweight structure that can withstand certain loads or fulfil specific functional requirements.
+
+In this master project, we will study how to find an optimal shape of a mechanical structure in 2D and/or in 3D to minimize the compliance of the structure subject to a specific loading with the fixed volume constraint. This loading can be described as surface traction and body force on the structure. The compliance is roughly as the work of the external force on the structure. Therefore, by minimizing the compliance, we are maximizing the overall stiffness of the structure subject to the loading condition. As for the constraint, we will enforce in this project the fixed volume fraction. That is the optimized design will have a volume that is of a fraction of the initial design domain.
+
+In the end of the project, the student will learn some basics of finite element method, optimization theory and how to implement algorithms efficient in Python or MATLAB. The final design will be a 2D or 3D solid structures.
+
+To understand the project better, the following references can be useful -- seeing photos can be alrealdy useful:
+
+(1) https://en.wikipedia.org/wiki/Topology_optimization
+(2) https://link.springer.com/article/10.1007/s001580050176
+(3) https://link.springer.com/article/10.1007/s00158-013-0978-6
+
+## Prerequisite Skills
+
+The project is heavy on programming and numerical methods. In addition, knowledge of finite element method for continuum mechanics and structural mechanics is crucial, and henceforth required. The student should be able to use at least one of the three programming languages: (i) Python, (ii) MATLAB or (iii) C++. Preliminary code in MATLAB, research notes and weekly meetings will be provided.
+
+## Courses 
+ENG4110P BEng Individual Project (Hons)
+
+## Programmes
+
+- Civil Engineering,BEng
+- Civil Eng with Archtct,BEng
+- Mechanical Engineering,BEng
+- Mech Eng with Aero,BEng 
+- Civil Engineering,MEng
+- Civil Eng with Archtct,MEng
+- Mechanical Engineering,MEng
+- Mech Eng with Aero,MEng 

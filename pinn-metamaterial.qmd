@@ -1,0 +1,43 @@
+---
+author: Khiem Nguyen
+format:
+    html:
+        embed-resources: true
+---
+
+# Physics-informed NNs for metamaterials
+
+## Title
+
+Energy-based Physics-informed Neural Networks for studying metamaterials & composites
+
+## Description
+
+Disclaimer: The student should have completed an Intro to Machine Learning and Artificial Intelligence 4. The student must be able to implement various neural network architectures using PyTorch (or Jax) before choosing this project. Without any experience in ML and AI, the student MUST have strong will to read complex mathematical formulas for deep neural networks. This project requires deep understanding of neural networks and optimization methods, rather than just conventional and widely available code that could be found online.
+
+Materials with designed microstructures can exhibit effective mechanical properties that are rare or non-existent in nature. Their analysis usually requires accurate and efficient homogenization tools capable of handling complex geometries and large deformations. Unlike composites with finite phase transformations, metamaterials often feature infinite phase contrast (such as materials versus void space) and complex morphologies that challenge conventional numerical methods. 
+In this thesis, we study and implement a mesh-free physics-informed neural network (PINN) framework designed specifically for homogenization of periodic microstructures, including metamaterials and representative composite elements. The framework is a good replacement of the famous class of finite element methods and also Fast-Fourier-Transform-based methods.
+
+ The physics-informed neural networks will be applied to study behaviors of periodic mmicrostructures. This kind of neural networks will include the periodic boundary conditions and the averaging macroscopic loading conditions directly into the solution output. The loss function is set up based on the energy-based residual formulation that enables reliable convergence and physically sound, efficiently solving for both linear and nonlinear problems of hyperelastic materials. The proposed approach is validated against several (up to 5) metamaterial microstructure, including lattices.
+
+Inverse design of metamaterials can be also achieved by using physics-informed neural networks, but this is out of scope of this MSc thesis.
+
+This paper gives you an initial idea of the project: https://www.sciencedirect.com/science/article/pii/S0022509626000426
+
+
+## Prerequisite Skills
+
+(1) The student should have learned Introduction to Machine Learning and Artificial Intelligence 4, or must have been able to implement a feedforward neural network using PyTorch, before choosing this project. Without any experience with Machine Learning, the student MUST have strong will power to learn deep neural networks with complex mathematical formulations.
+
+(2) The project is heavy on the implementation of modern machine learning and numerical methods. A strong background in multivariable calculus and differential equations is essential. (3) The student should be able to program in Python comfortably, as the project will involve using deep learning frameworks such as PyTorch. Since the implementation will be performed in a Linux/Ubuntu environment (e.g., the Cognition Cluster), familiarity with the command line and Python libraries like NumPy and SciPy is a tremendous advantage.
+
+## Courses 
+
+ENG4110P BEng Individual Project (Hons)
+ENG5041P MEng Individual Project (Hons)
+
+## Programmes
+
+- Civil Engineering,BEng
+- Mechanical Engineering,BEng
+- Robotics & Artificial Intellegence, MEng 

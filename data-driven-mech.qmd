@@ -1,0 +1,45 @@
+---
+author: Khiem Nguyen
+format:
+    html:
+        embed-resources: true
+---
+
+
+# Data-driven Ccomputational Mechanics
+
+## Title
+
+Topology optimization for mechanical structures
+
+## Description
+
+# Description
+
+A standard boundary value problem (BVP) in continuum mechanics consists of three key ingredients: (A) Compatibility conditions, (B) conservation laws, and (C) a constitutive law or a material law. However, a material law is normally proposed by fitting material data into a pre-defined functional relationship and thus contains human-made errors and biases. In the data-driven boundary value problem, a material law like (C) does not exist. Instead, there are abundant material data points in terms of strain-stress pairs collected in a material dataset. In a classical BVP, we seek the solution to the equilibrium equation (derived from conservation laws) that preserves both the compatibility condition and a given material law.
+
+In this project, a new computing paradigm, which is normally referred to as a distance-minimizing method, will be used to solve the data-driven problems in mechanics. In this manner, the calculations are carried out directly from experimental material data and pertinent constraints and conservation laws, such as compatibility and equilibrium, thus bypassing the empirical material modeling step of conventional computing altogether. Data-driven solvers aim to find the state satisfying the conservation laws (or equilibrium equations) that is closest to the data set. The data-driven solver is constructed based on a concept of an optimization problem, i.e., a double-minimizing problem. At the end of the project, the students will understand some interesting concepts in optimization theory and know how to write a program to solve boundary value problems numerically.
+
+To have a first state of the project, the students are referred to the following references -- The students should be able to download these references using eduroam:
+
+(1)    https://arxiv.org/abs/1510.04232
+(2)    https://doi.org/10.1016/j.compstruc.2017.07.031
+(3)    https://doi.org/10.1016/j.cma.2020.112898
+
+## Prerequisite Skills
+
+The student should feel comfortable with programming languages such as MATLAB and/or Python. Python is preferable though. Some knowledge of Continuum Mechanics would be fantastic. It is essential that the students are comfortable with writing code in Python and are able to use NumPy and SciPy packages in Python.
+
+## Courses 
+ENG4110P BEng Individual Project (Hons)
+
+## Programmes
+
+- Civil Engineering,BEng
+- Civil Eng with Archtct,BEng
+- Mechanical Engineering,BEng
+- Mech Eng with Aero,BEng 
+- Civil Engineering,MEng
+- Civil Eng with Archtct,MEng
+- Mechanical Engineering,MEng
+- Mech Eng with Aero,MEng 

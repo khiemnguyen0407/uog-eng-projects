@@ -1,0 +1,44 @@
+---
+author: Khiem Nguyen
+format:
+    html:
+        embed-resources: true
+---
+
+# Auxetic Materials
+
+## Title
+
+Topology optimization for mechanical structures
+
+## Description
+
+# Description
+
+Metamaterials are purposely designed to produce characteristics that a conventional material can’t exhibit. Over the past several decades, metamaterials have been created that can manipulate optical, acoustic, thermal, and mechanical properties. Specific applications include optical materials that act as perfect lenses, perfect acoustic dampeners, negative thermal expansion, and "NEGATIVE" stiffness, negative Poisson's ratio mechanical metamaterials. Mechanical metamaterials can be used as solutions for a variety of problems since they can be designed for particular applications to replace materials that are commonly used. Metamaterials are made from assemblies of multiple elements fashioned from composite materials such as metals and plastics. The materials are usually arranged in repeating patterns, at scales that are smaller than the wavelengths of the phenomena they influence. Metamaterials derive their properties not from the properties of the base materials, but from their newly designed structures. Mechanical metamaterials with the negative Poisson’s ratio can be created, no matter the base material. Most materials get thinner when we stretch them, but mechanical metamaterials with a negative Poisson’s ratio (so-called “AUXETIC” materials) get thicker when they are put under tension. Auxetic materials can function as energy absorbers and are generally less prone to fatigue than their conventional counterparts.
+
+In this project, we study how to design auxetic materials by assembling structural elements in a clever geometrical fashion. In addition, we investigate Poisson's ratio of these designed materials by studying the mechanical response of a building block of such materials using finite element methods.
+
+To understand the project better, the following references can be useful -- seeing photos can be alrealdy useful:
+
+(1) https://en.wikipedia.org/wiki/Auxetics
+(2) https://hal.science/hal-04096537/document
+(3) https://materiability.com/portfolio/auxetics/
+
+## Prerequisite Skills
+
+The project is heavy on implementation of numerical methods. The student should be able to program in Python comfortably. Having experience in using NumPy and SciPy is a tremendous advantage. Preliminary code in MATLAB, research notes and weekly meetings will be provided.
+
+## Courses 
+ENG4110P BEng Individual Project (Hons)
+
+## Programmes
+
+- Civil Engineering,BEng
+- Civil Eng with Archtct,BEng
+- Mechanical Engineering,BEng
+- Mech Eng with Aero,BEng 
+- Civil Engineering,MEng
+- Civil Eng with Archtct,MEng
+- Mechanical Engineering,MEng
+- Mech Eng with Aero,MEng 
